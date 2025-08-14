@@ -5,54 +5,34 @@
         Find Your Perfect Plant
       </h1>
       <p class="mt-2 text-green-700">
-        Answer a few questions to get personalized plant recommendations for your home.
+        Select your location to get personalized recommendations.
       </p>
 
       <form @submit.prevent="getRecommendations" class="mt-6 space-y-4">
-        <!-- County -->
+        <!-- County selection -->
         <select
           v-model="selectedCounty"
           class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
         >
           <option value="">Select County</option>
-          <option v-for="county in counties" :key="county" :value="county">
-            {{ county }}
+          <option v-for="county in locations" :key="county.county" :value="county.county">
+            {{ county.county }}
           </option>
         </select>
 
-        <!-- Sub-county -->
+        <!-- Town selection -->
         <select
-          v-model="selectedSubCounty"
+          v-model="selectedTown"
           :disabled="!selectedCounty"
-          class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500 disabled:opacity-50"
+          class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
         >
-          <option value="">Select Sub-county</option>
-          <option v-for="sub in subCounties" :key="sub" :value="sub">
-            {{ sub }}
-          </option>
-        </select>
-
-        <!-- Ward -->
-        <select
-          v-model="selectedWard"
-          :disabled="!selectedSubCounty"
-          class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500 disabled:opacity-50"
-        >
-          <option value="">Select Ward</option>
-          <option v-for="ward in wards" :key="ward" :value="ward">
-            {{ ward }}
-          </option>
-        </select>
-
-        <!-- Village -->
-        <select
-          v-model="selectedVillage"
-          :disabled="!selectedWard"
-          class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500 disabled:opacity-50"
-        >
-          <option value="">Select Village</option>
-          <option v-for="village in villages" :key="village" :value="village">
-            {{ village }}
+          <option value="">Select Town</option>
+          <option
+            v-for="town in filteredTowns"
+            :key="town"
+            :value="town"
+          >
+            {{ town }}
           </option>
         </select>
 
@@ -68,38 +48,20 @@
 </template>
 
 <script setup>
-import { ref, computed } from 'vue';
-import locations from '~/data/location.js';
+import { ref, computed } from "vue";
+import { locations } from "~/data/location.js"; // Your location.js file
 
-const selectedCounty = ref('');
-const selectedSubCounty = ref('');
-const selectedWard = ref('');
-const selectedVillage = ref('');
+const selectedCounty = ref("");
+const selectedTown = ref("");
 
-const counties = Object.keys(locations);
-
-const subCounties = computed(() =>
-  selectedCounty.value ? Object.keys(locations[selectedCounty.value]) : []
-);
-
-const wards = computed(() =>
-  selectedCounty.value && selectedSubCounty.value
-    ? Object.keys(locations[selectedCounty.value][selectedSubCounty.value])
-    : []
-);
-
-const villages = computed(() =>
-  selectedCounty.value && selectedSubCounty.value && selectedWard.value
-    ? locations[selectedCounty.value][selectedSubCounty.value][selectedWard.value]
-    : []
-);
+const filteredTowns = computed(() => {
+  const countyData = locations.find(c => c.county === selectedCounty.value);
+  return countyData ? countyData.towns : [];
+});
 
 const getRecommendations = () => {
-  console.log("Fetching recommendations for:", {
-    county: selectedCounty.value,
-    subCounty: selectedSubCounty.value,
-    ward: selectedWard.value,
-    village: selectedVillage.value
-  });
+  console.log("County:", selectedCounty.value);
+  console.log("Town:", selectedTown.value);
+  // Add your API or logic here
 };
 </script>

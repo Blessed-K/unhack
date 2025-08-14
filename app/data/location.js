@@ -1,56 +1,74 @@
-export default {
-  Machakos: {
-    Kangundo: {
-      "Kangundo Central": ["Village A", "Village B", "Village C"],
-      "Kangundo East": ["Village D", "Village E", "Village F"]
-    },
-    Mwala: {
-      "Mwala Central": ["Village G", "Village H"],
-      "Mwala East": ["Village I", "Village J"]
-    }
+export const locations = [
+  {
+    county: "Kakamega",
+    towns: [
+      "Musanda",
+      "Ikolomani",
+      "Butere",
+      "Masati",
+      "Mureko",
+      "Kakamega Town",
+      "Muhanda",
+      "Nanga",
+      "Sigalagala",
+      "Kiming'ini"
+    ]
   },
-
-  Kirinyaga: {
-    Kerugoya: {
-      "Kerugoya West": ["Village K", "Village L"],
-      "Kerugoya East": ["Village M", "Village N"]
-    },
-    Mwea: {
-      "Mwea Central": ["Village O", "Village P"],
-      "Mwea East": ["Village Q", "Village R"]
-    }
+  {
+    county: "Kilifi",
+    towns: [
+      "Malindi",
+      "Kilifi",
+      "Watamu",
+      "Mambrui",
+      "Mtwapa"
+    ]
   },
-
-  Malindi: {
-    MalindiTown: {
-      "Barani Ward": ["Village S", "Village T"],
-      "Ganda Ward": ["Village U", "Village V"]
-    },
-    Magarini: {
-      "Marafa Ward": ["Village W", "Village X"],
-      "Garashi Ward": ["Village Y", "Village Z"]
-    }
+  {
+    county: "Kirinyaga",
+    towns: [
+      "Sagana",
+      "Wanguru",
+      "Kutus",
+      "Wamumu",
+      "Githagoya",
+      "Ndima",
+      "Kerugoya"
+    ]
   },
-
-  Turkana: {
-    Lodwar: {
-      "Kanamkemer Ward": ["Village AA", "Village AB"],
-      "Kerio Ward": ["Village AC", "Village AD"]
-    },
-    Kakuma: {
-      "Kakuma Ward": ["Village AE", "Village AF"],
-      "Kalobeyei Ward": ["Village AG", "Village AH"]
-    }
+  {
+    county: "Machakos",
+    towns: [
+      "Matuu",
+      "Ekarakara",
+      "Kithimani",
+      "Kabaa",
+      "Katheka",
+      "Machakos",
+      "Kangundo",
+      "Kyangala",
+      "Kasaini",
+      "Nzaikoni",
+      "Athi River",
+      "Joska",
+      "Konza",
+      "Kenplains"
+    ]
   },
-
-  Kakamega: {
-    KakamegaCentral: {
-      "Butsotso East": ["Village AI", "Village AJ"],
-      "Butsotso South": ["Village AK", "Village AL"]
-    },
-    Lugari: {
-      "Lumakanda Ward": ["Village AM", "Village AN"],
-      "Mautuma Ward": ["Village AO", "Village AP"]
-    }
+  {
+    county: "Turkana",
+    towns: [
+      "Lodwar",
+      "Kosipirr",
+      "Lokichar",
+      "Loperot",
+      "Muriling",
+      "Kainuk",
+      "Anglogitat",
+      "Nganukonharengak",
+      "Kalobeyei",
+      "Oropoi",
+      "Lomelo"
+    ]
   }
-};
+];
