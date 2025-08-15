@@ -1,0 +1,16 @@
+Crop,Soil_pH,Soil_Type,Fertility,Drainage,Temperature,Rainfall,Sunlight,Wind,Topography,Forest_Cover,Pollution,Soil_pH_min,Soil_pH_max,Temp_min_C,Temp_max_C,Rainfall_min_mm,Rainfall_max_mm,Sun_hours_min,Sun_hours_max,N_req_min_kg_ha,N_req_max_kg_ha,P2O5_req_min_kg_ha,P2O5_req_max_kg_ha,K2O_req_min_kg_ha,K2O_req_max_kg_ha,Primary_nutrient
+Maize,5.5-7.0,Loam,High,Good,18-27°C,500-800mm,6-8 hrs/day,Low,Flat to gently sloping,Low,Low,5.5,-7.0,18.0,-27.0,500.0,-800.0,6.0,-8.0,150.0,220.0,40.0,90.0,60.0,150.0,N
+Beans,6.0-6.8,Loam,Moderate,Moderate to good,15-25°C,300-500mm,6 hrs/day,Moderate,Gentle slopes,Moderate,Low,6.0,-6.8,15.0,-25.0,300.0,-500.0,6.0,6.0,0.0,100.0,20.0,60.0,20.0,120.0,K
+Cassava,5.5-7.5,Sandy Loam,Low to moderate,Well-drained,20-30°C,1000-1500mm,Full sun,Low,Flat,Low,Tolerant,5.5,-7.5,20.0,-30.0,1000.0,-1500.0,,,30.0,100.0,5.0,50.0,50.0,200.0,K
+Sorghum,5.5-7.5,Sandy Loam,Low to moderate,Good,25-30°C,400-600mm,8 hrs/day,Tolerant,Flat to slightly sloped,Low,Low,5.5,-7.5,25.0,-30.0,400.0,-600.0,8.0,8.0,30.0,60.0,20.0,40.0,0.0,30.0,N
+Tea,4.5-6.0,"Acidic, well-drained",High organic matter,Excellent,18-30°C,1200-1400mm,Partial shade,Sheltered,Hilly,High,Low,4.5,-6.0,18.0,-30.0,1200.0,-1400.0,,,100.0,250.0,20.0,60.0,90.0,150.0,N
+Coffee,6.0-6.5,Loam,High,Good,15-24°C,1000-2000mm,Partial shade,Low,Hilly,Moderate,Low,6.0,-6.5,15.0,-24.0,1000.0,-2000.0,,,150.0,400.0,20.0,80.0,200.0,400.0,K
+Bananas,5.5-7.0,Loam,High,Good,26-30°C,1000-2500mm,Full sun,Sheltered,Lowlands to mid-altitudes,Moderate,Low,5.5,-7.0,26.0,-30.0,1000.0,-2500.0,,,200.0,400.0,20.0,60.0,300.0,1200.0,K
+Millet,5.0-7.0,Sandy Loam,Low,Good,20-30°C,250-500mm,Full sun,Tolerant,Flat,Low,Low,5.0,-7.0,20.0,-30.0,250.0,-500.0,,,40.0,60.0,20.0,30.0,30.0,50.0,N
+Macadamia,5.5-6.5,Loam,Moderate,Excellent,20-25°C,1000-2000mm,Full sun,Sheltered,Slopes,Moderate,Low,5.5,-6.5,20.0,-25.0,1000.0,-2000.0,,,50.0,150.0,10.0,50.0,100.0,300.0,K
+Rice,5.5-6.5,Clay,High,Poor (flooded),20-27°C,1200-1500mm,Full sun,Low,Flat,Moderate,Low,5.5,-6.5,20.0,-27.0,1200.0,-1500.0,,,100.0,160.0,40.0,80.0,40.0,80.0,N
+Carrots,6.0-6.8,Sandy Loam,Moderate,Good,15-20°C,600-800mm,6 hrs/day,Low,Flat,Low,Low,6.0,-6.8,15.0,-20.0,600.0,-800.0,6.0,6.0,100.0,200.0,50.0,90.0,100.0,200.0,N
+Avocados,6.0-6.5,Loam,High,Excellent,20-25°C,1000-1200mm,Full sun,Sheltered,Gentle slopes,Moderate,Low,6.0,-6.5,20.0,-25.0,1000.0,-1200.0,,,150.0,300.0,25.0,70.0,200.0,600.0,K
+Green grams,6.2-7.2,Sandy Loam,Low,Good,20-30°C,300-600mm,Full sun,Moderate,Flat,Low,Low,6.2,-7.2,20.0,-30.0,300.0,-600.0,,,10.0,25.0,25.0,50.0,0.0,50.0,P
+Sweet potatoes,5.5-6.5,Sandy Loam,Moderate,Well-drained,21-26°C,750-1200mm,Full sun,Low,Gentle slopes,Low,Low,5.5,-6.5,21.0,-26.0,750.0,-1200.0,,,34.0,120.0,50.0,100.0,84.0,200.0,K
+Kales,6.0-7.0,Loam,High,Good,16-24°C,500-700mm,6-8 hrs/day,Moderate,Flat to gently sloping,Low,Low,6.0,-7.0,16.0,-24.0,500.0,-700.0,6.0,-8.0,100.0,200.0,40.0,80.0,100.0,200.0,N
